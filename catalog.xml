@@ -1,13 +1,2191 @@
 <?xml version='1.0' encoding='utf-8'?>
 <catalog>
   <offer>
+    <id>IMAX-0001</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A2251 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>17500</price>
+    <sku>IMAX-0001</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0002</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A2485 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>45000</price>
+    <sku>IMAX-0002</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0003</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A2681 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>28500</price>
+    <sku>IMAX-0003</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0004</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A2779 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>45000</price>
+    <sku>IMAX-0004</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0005</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A2941 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>35000</price>
+    <sku>IMAX-0005</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0006</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A3112 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>50000</price>
+    <sku>IMAX-0006</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0007</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A3113 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>28500</price>
+    <sku>IMAX-0007</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0008</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A3114 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>35000</price>
+    <sku>IMAX-0008</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0009</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A2918 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>50000</price>
+    <sku>IMAX-0009</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0010</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A3186 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>60000</price>
+    <sku>IMAX-0010</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0011</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A3240 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>44500</price>
+    <sku>IMAX-0011</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0012</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A3241 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>44500</price>
+    <sku>IMAX-0012</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0013</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A3401 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>50000</price>
+    <sku>IMAX-0013</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0014</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A3448 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>40000</price>
+    <sku>IMAX-0014</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0015</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A2338 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>23500</price>
+    <sku>IMAX-0015</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0016</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A2442 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>45000</price>
+    <sku>IMAX-0016</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0017</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A3185 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>50000</price>
+    <sku>IMAX-0017</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0018</id>
+    <name>Матрица (дисплей в сборе с крышкой) для MacBook A2992 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>50000</price>
+    <sku>IMAX-0018</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0019</id>
+    <name>Топкейс для MacBook A2251 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6000</price>
+    <sku>IMAX-0019</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0020</id>
+    <name>Топкейс для MacBook A2485 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0020</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0021</id>
+    <name>Топкейс для MacBook A2681 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12000</price>
+    <sku>IMAX-0021</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0022</id>
+    <name>Топкейс для MacBook A2779 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0022</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0023</id>
+    <name>Топкейс для MacBook A2941 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0023</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0024</id>
+    <name>Топкейс для MacBook A3112 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>16500</price>
+    <sku>IMAX-0024</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0025</id>
+    <name>Топкейс для MacBook A3113 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0025</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0026</id>
+    <name>Топкейс для MacBook A3114 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>14500</price>
+    <sku>IMAX-0026</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0027</id>
+    <name>Топкейс для MacBook A2918 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>16500</price>
+    <sku>IMAX-0027</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0028</id>
+    <name>Топкейс для MacBook A3186 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>22500</price>
+    <sku>IMAX-0028</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0029</id>
+    <name>Топкейс для MacBook A3240 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>16500</price>
+    <sku>IMAX-0029</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0030</id>
+    <name>Топкейс для MacBook A3241 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>20000</price>
+    <sku>IMAX-0030</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0031</id>
+    <name>Топкейс для MacBook A3401 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>18500</price>
+    <sku>IMAX-0031</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0032</id>
+    <name>Топкейс для MacBook A3448 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>25000</price>
+    <sku>IMAX-0032</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0033</id>
+    <name>Топкейс для MacBook A2337 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0033</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0034</id>
+    <name>Топкейс для MacBook A2338 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0034</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0035</id>
+    <name>Топкейс для MacBook A2442 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0035</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0036</id>
+    <name>Топкейс для MacBook A3185 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>18500</price>
+    <sku>IMAX-0036</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0037</id>
+    <name>Топкейс для MacBook A2992 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>14500</price>
+    <sku>IMAX-0037</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0038</id>
+    <name>Аккумулятор для MacBook A2251 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0038</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0039</id>
+    <name>Аккумулятор для MacBook A2485 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0039</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0040</id>
+    <name>Аккумулятор для MacBook A2681 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0040</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0041</id>
+    <name>Аккумулятор для MacBook A2779 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0041</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0042</id>
+    <name>Аккумулятор для MacBook A2941 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0042</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0043</id>
+    <name>Аккумулятор для MacBook A3112 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0043</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0044</id>
+    <name>Аккумулятор для MacBook A3113 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0044</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0045</id>
+    <name>Аккумулятор для MacBook A3114 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0045</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0046</id>
+    <name>Аккумулятор для MacBook A2918 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0046</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0047</id>
+    <name>Аккумулятор для MacBook A3186 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>15000</price>
+    <sku>IMAX-0047</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0048</id>
+    <name>Аккумулятор для MacBook A3240 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>15000</price>
+    <sku>IMAX-0048</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0049</id>
+    <name>Аккумулятор для MacBook A3241 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>15000</price>
+    <sku>IMAX-0049</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0050</id>
+    <name>Аккумулятор для MacBook A3401 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>15000</price>
+    <sku>IMAX-0050</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0051</id>
+    <name>Аккумулятор для MacBook A3448 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>15000</price>
+    <sku>IMAX-0051</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0052</id>
+    <name>Аккумулятор для MacBook A2338 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0052</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0053</id>
+    <name>Аккумулятор для MacBook A2442 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0053</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0054</id>
+    <name>Аккумулятор для MacBook A3185 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>15000</price>
+    <sku>IMAX-0054</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0055</id>
+    <name>Аккумулятор для MacBook A2992 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0055</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0056</id>
+    <name>Аккумулятор для MacBook A2337 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0056</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0057</id>
+    <name>Материнская плата под SWAP для MacBook A2251 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0057</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0058</id>
+    <name>Материнская плата под SWAP для MacBook A2485 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>20000</price>
+    <sku>IMAX-0058</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0059</id>
+    <name>Материнская плата под SWAP для MacBook A2681 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0059</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0060</id>
+    <name>Материнская плата под SWAP для MacBook A2779 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>20000</price>
+    <sku>IMAX-0060</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0061</id>
+    <name>Материнская плата под SWAP для MacBook A2941 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>18500</price>
+    <sku>IMAX-0061</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0062</id>
+    <name>Материнская плата под SWAP для MacBook A3112 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>25000</price>
+    <sku>IMAX-0062</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0063</id>
+    <name>Материнская плата под SWAP для MacBook A3114 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>20000</price>
+    <sku>IMAX-0063</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0064</id>
+    <name>Материнская плата под SWAP для MacBook A2918 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>20000</price>
+    <sku>IMAX-0064</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0065</id>
+    <name>Материнская плата под SWAP для MacBook A3186 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>30000</price>
+    <sku>IMAX-0065</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0066</id>
+    <name>Материнская плата под SWAP для MacBook A3240 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>18500</price>
+    <sku>IMAX-0066</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0068</id>
+    <name>Материнская плата под SWAP для MacBook A3448 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>28500</price>
+    <sku>IMAX-0068</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0069</id>
+    <name>Материнская плата под SWAP для MacBook A2337 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0069</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0070</id>
+    <name>Материнская плата под SWAP для MacBook A2338 M2 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0070</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0071</id>
+    <name>Материнская плата под SWAP для MacBook A2338 (M1) — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0071</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0072</id>
+    <name>Материнская плата под SWAP для MacBook A3401 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>25000</price>
+    <sku>IMAX-0072</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0073</id>
+    <name>Материнская плата под SWAP для MacBook A2442 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>18500</price>
+    <sku>IMAX-0073</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0074</id>
+    <name>Материнская плата под SWAP для MacBook A3185 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>25000</price>
+    <sku>IMAX-0074</sku>
+    <amount>1</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0075</id>
+    <name>Материнская плата под SWAP для MacBook A2992 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>25000</price>
+    <sku>IMAX-0075</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0076</id>
+    <name>Трекпад (тачпад) для MacBook A2681 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4000</price>
+    <sku>IMAX-0076</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0077</id>
+    <name>Трекпад (тачпад) для MacBook A2779 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0077</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0078</id>
+    <name>Трекпад (тачпад) для MacBook A2141 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0078</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0079</id>
+    <name>Трекпад (тачпад) для MacBook A2338 M1 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4000</price>
+    <sku>IMAX-0079</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0080</id>
+    <name>Трекпад (тачпад) для MacBook A2485 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0080</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0081</id>
+    <name>Трекпад (тачпад) для MacBook A2338 M2 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4000</price>
+    <sku>IMAX-0081</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0082</id>
+    <name>Трекпад (тачпад) для MacBook A2442 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0082</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0083</id>
+    <name>Трекпад (тачпад) для MacBook A2941 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0083</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0084</id>
+    <name>Трекпад (тачпад) для MacBook A2337 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3000</price>
+    <sku>IMAX-0084</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0085</id>
+    <name>Трекпад (тачпад) для MacBook A2251 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3000</price>
+    <sku>IMAX-0085</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0086</id>
+    <name>Крышка задняя для Mac Book Air 13 M2 (A2681)</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0086</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0087</id>
+    <name>Дисплей для iPhone 8 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0087</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0088</id>
+    <name>Дисплей для iPhone XS — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0088</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0089</id>
+    <name>Дисплей для iPhone SE 2020 / 2022 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1000</price>
+    <sku>IMAX-0089</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0090</id>
+    <name>Дисплей для iPhone 11 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0090</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0091</id>
+    <name>Дисплей для iPhone 12 mini — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0091</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0092</id>
+    <name>Дисплей для iPhone 12 / 12 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0092</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0093</id>
+    <name>Дисплей для iPhone 13 mini — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>9500</price>
+    <sku>IMAX-0093</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0094</id>
+    <name>Дисплей для iPhone 13 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0094</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0095</id>
+    <name>Дисплей для iPhone 14 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0095</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0096</id>
+    <name>Дисплей для iPhone 14 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7500</price>
+    <sku>IMAX-0096</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0097</id>
+    <name>Дисплей для iPhone 14 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10500</price>
+    <sku>IMAX-0097</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0098</id>
+    <name>Дисплей для iPhone 15 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7500</price>
+    <sku>IMAX-0098</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0099</id>
+    <name>Дисплей для iPhone 15 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0099</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0100</id>
+    <name>Дисплей для iPhone 15 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>14500</price>
+    <sku>IMAX-0100</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0101</id>
+    <name>Дисплей для iPhone 15 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>16500</price>
+    <sku>IMAX-0101</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0102</id>
+    <name>Дисплей для iPhone 16e — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10500</price>
+    <sku>IMAX-0102</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0103</id>
+    <name>Дисплей для iPhone 16 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>11500</price>
+    <sku>IMAX-0103</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0104</id>
+    <name>Дисплей для iPhone 16 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>21500</price>
+    <sku>IMAX-0104</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0105</id>
+    <name>Дисплей для iPhone 17 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>20000</price>
+    <sku>IMAX-0105</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0106</id>
+    <name>Дисплей для iPhone 17 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>21500</price>
+    <sku>IMAX-0106</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0107</id>
+    <name>Дисплей для iPhone 17 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>22500</price>
+    <sku>IMAX-0107</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0109</id>
+    <name>Корпус в сборе для iPhone 8 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0109</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0110</id>
+    <name>Корпус в сборе для iPhone XS — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0110</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0111</id>
+    <name>Корпус в сборе для iPhone XR — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0111</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0112</id>
+    <name>Корпус в сборе для iPhone SE 2016 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>800</price>
+    <sku>IMAX-0112</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0113</id>
+    <name>Корпус в сборе для iPhone SE 2020 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0113</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0114</id>
+    <name>Корпус в сборе для iPhone SE 2022 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0114</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0115</id>
+    <name>Корпус в сборе для iPhone 11 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0115</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0116</id>
+    <name>Корпус в сборе для iPhone 11 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0116</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0117</id>
+    <name>Корпус в сборе для iPhone 12 mini — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0117</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0118</id>
+    <name>Корпус в сборе для iPhone 12 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0118</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0119</id>
+    <name>Корпус в сборе для iPhone 12 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3000</price>
+    <sku>IMAX-0119</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0120</id>
+    <name>Корпус в сборе для iPhone 13 mini — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5500</price>
+    <sku>IMAX-0120</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0121</id>
+    <name>Корпус в сборе для iPhone 13 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0121</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0122</id>
+    <name>Корпус в сборе для iPhone 14 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6000</price>
+    <sku>IMAX-0122</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0123</id>
+    <name>Корпус в сборе для iPhone 14 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7000</price>
+    <sku>IMAX-0123</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0124</id>
+    <name>Корпус в сборе для iPhone 14 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0124</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0125</id>
+    <name>Корпус в сборе для iPhone 14 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0125</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0126</id>
+    <name>Корпус в сборе для iPhone 15 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0126</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0127</id>
+    <name>Корпус в сборе для iPhone 15 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0127</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0128</id>
+    <name>Корпус в сборе для iPhone 15 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0128</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0129</id>
+    <name>Корпус в сборе для iPhone 15 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>18500</price>
+    <sku>IMAX-0129</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0130</id>
+    <name>Корпус в сборе для iPhone 16e — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12000</price>
+    <sku>IMAX-0130</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0131</id>
+    <name>Корпус в сборе для iPhone 16 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0131</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0132</id>
+    <name>Корпус в сборе для iPhone 16 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>14500</price>
+    <sku>IMAX-0132</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0133</id>
+    <name>Корпус в сборе для iPhone 17 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>16500</price>
+    <sku>IMAX-0133</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0134</id>
+    <name>Корпус в сборе для iPhone 17 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>21500</price>
+    <sku>IMAX-0134</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0135</id>
+    <name>Корпус в сборе для iPhone 17 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>22500</price>
+    <sku>IMAX-0135</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0137</id>
+    <name>Аккумулятор для iPhone XS — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>900</price>
+    <sku>IMAX-0137</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0138</id>
+    <name>Аккумулятор для iPhone SE 2020 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>800</price>
+    <sku>IMAX-0138</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0139</id>
+    <name>Аккумулятор для iPhone SE 2022 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1000</price>
+    <sku>IMAX-0139</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0140</id>
+    <name>Аккумулятор для iPhone 11 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0140</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0141</id>
+    <name>Аккумулятор для iPhone 12 mini — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0141</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0142</id>
+    <name>Аккумулятор для iPhone 12 / 12 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2200</price>
+    <sku>IMAX-0142</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0143</id>
+    <name>Аккумулятор для iPhone 13 mini — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0143</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0144</id>
+    <name>Аккумулятор для iPhone 13 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3000</price>
+    <sku>IMAX-0144</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0145</id>
+    <name>Аккумулятор для iPhone 14 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3000</price>
+    <sku>IMAX-0145</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0146</id>
+    <name>Аккумулятор для iPhone 14 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0146</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0147</id>
+    <name>Аккумулятор для iPhone 15 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3800</price>
+    <sku>IMAX-0147</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0148</id>
+    <name>Аккумулятор для iPhone 15 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0148</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0149</id>
+    <name>Аккумулятор для iPhone 15 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0149</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0150</id>
+    <name>Аккумулятор для iPhone 15 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5500</price>
+    <sku>IMAX-0150</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0151</id>
+    <name>Аккумулятор для iPhone 16e — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4000</price>
+    <sku>IMAX-0151</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0152</id>
+    <name>Аккумулятор для iPhone 16 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0152</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0153</id>
+    <name>Аккумулятор для iPhone 16 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0153</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0154</id>
+    <name>Аккумулятор для iPhone 17 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5500</price>
+    <sku>IMAX-0154</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0155</id>
+    <name>Аккумулятор для iPhone 17 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0155</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0156</id>
+    <name>Аккумулятор для iPhone 17 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7500</price>
+    <sku>IMAX-0156</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0157</id>
+    <name>Материнская плата под SWAP для iPhone SE 2020 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0157</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0158</id>
+    <name>Материнская плата под SWAP для iPhone SE 2022 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0158</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0159</id>
+    <name>Материнская плата под SWAP для iPhone 8 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0159</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0160</id>
+    <name>Материнская плата под SWAP для iPhone X — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0160</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0161</id>
+    <name>Материнская плата под SWAP для iPhone XR — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>600</price>
+    <sku>IMAX-0161</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0162</id>
+    <name>Материнская плата под SWAP для iPhone XS — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0162</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0163</id>
+    <name>Материнская плата под SWAP для iPhone XS Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0163</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0164</id>
+    <name>Материнская плата под SWAP для iPhone 11 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>800</price>
+    <sku>IMAX-0164</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0165</id>
+    <name>Материнская плата под SWAP для iPhone 11 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0165</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0166</id>
+    <name>Материнская плата под SWAP для iPhone 11 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0166</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0167</id>
+    <name>Материнская плата под SWAP для iPhone 12 mini — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0167</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0168</id>
+    <name>Материнская плата под SWAP для iPhone 12 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0168</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0169</id>
+    <name>Материнская плата под SWAP для iPhone 12 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0169</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0170</id>
+    <name>Материнская плата под SWAP для iPhone 13 mini — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0170</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0171</id>
+    <name>Материнская плата под SWAP для iPhone 13 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0171</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0172</id>
+    <name>Материнская плата под SWAP для iPhone 13 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0172</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0173</id>
+    <name>Материнская плата под SWAP для iPhone 13 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0173</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0174</id>
+    <name>Материнская плата под SWAP для iPhone 14 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0174</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0175</id>
+    <name>Материнская плата под SWAP для iPhone 14 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3000</price>
+    <sku>IMAX-0175</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0176</id>
+    <name>Материнская плата под SWAP для iPhone 14 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0176</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0177</id>
+    <name>Материнская плата под SWAP для iPhone 14 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0177</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0178</id>
+    <name>Материнская плата под SWAP для iPhone 15 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0178</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0179</id>
+    <name>Материнская плата под SWAP для iPhone 15 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0179</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0180</id>
+    <name>Материнская плата под SWAP для iPhone 15 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0180</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0181</id>
+    <name>Материнская плата под SWAP для iPhone 15 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6000</price>
+    <sku>IMAX-0181</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0182</id>
+    <name>Материнская плата под SWAP для iPhone 16e — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4000</price>
+    <sku>IMAX-0182</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0183</id>
+    <name>Материнская плата под SWAP для iPhone 16 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0183</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0184</id>
+    <name>Материнская плата под SWAP для iPhone 16 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6000</price>
+    <sku>IMAX-0184</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0185</id>
+    <name>Материнская плата под SWAP для iPhone 17 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6000</price>
+    <sku>IMAX-0185</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0186</id>
+    <name>Материнская плата под SWAP для iPhone 17 Pro 1TB — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>13500</price>
+    <sku>IMAX-0186</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0187</id>
+    <name>Материнская плата под SWAP для iPhone 17 Pro Max 1TB — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>14500</price>
+    <sku>IMAX-0187</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0188</id>
+    <name>Камера для iPhone 8 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>300</price>
+    <sku>IMAX-0188</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0189</id>
+    <name>Камера для iPhone XS — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>500</price>
+    <sku>IMAX-0189</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0190</id>
+    <name>Камера для iPhone XR — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>500</price>
+    <sku>IMAX-0190</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0191</id>
+    <name>Камера для iPhone SE 2016 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>300</price>
+    <sku>IMAX-0191</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0192</id>
+    <name>Камера для iPhone SE 2020 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>500</price>
+    <sku>IMAX-0192</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0193</id>
+    <name>Камера для iPhone SE 2022 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>500</price>
+    <sku>IMAX-0193</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0194</id>
+    <name>Камера для iPhone 11 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>500</price>
+    <sku>IMAX-0194</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0195</id>
+    <name>Камера для iPhone 11 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0195</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0196</id>
+    <name>Камера для iPhone 11 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0196</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0197</id>
+    <name>Камера для iPhone 12 mini — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0197</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0198</id>
+    <name>Камера для iPhone 12 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>500</price>
+    <sku>IMAX-0198</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0199</id>
+    <name>Камера для iPhone 13 mini — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1000</price>
+    <sku>IMAX-0199</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0200</id>
+    <name>Камера для iPhone 13 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>500</price>
+    <sku>IMAX-0200</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0201</id>
+    <name>Камера для iPhone 14 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3000</price>
+    <sku>IMAX-0201</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0202</id>
+    <name>Камера для iPhone 14 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3000</price>
+    <sku>IMAX-0202</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0203</id>
+    <name>Камера для iPhone 14 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0203</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0204</id>
+    <name>Камера для iPhone 14 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0204</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0205</id>
+    <name>Камера для iPhone 15 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3000</price>
+    <sku>IMAX-0205</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0206</id>
+    <name>Камера для iPhone 15 Plus — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0206</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0207</id>
+    <name>Камера для iPhone 15 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4000</price>
+    <sku>IMAX-0207</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0208</id>
+    <name>Камера для iPhone 15 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0208</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0209</id>
+    <name>Камера для iPhone 16e — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3000</price>
+    <sku>IMAX-0209</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0210</id>
+    <name>Камера для iPhone 16 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0210</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0211</id>
+    <name>Камера для iPhone 16 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0211</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0212</id>
+    <name>Камера для iPhone 17 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5500</price>
+    <sku>IMAX-0212</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0213</id>
+    <name>Камера для iPhone 17 Pro — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6000</price>
+    <sku>IMAX-0213</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0214</id>
+    <name>Камера для iPhone 17 Pro Max — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0214</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0215</id>
+    <name>Дисплей для iPad A1475 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0215</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0216</id>
+    <name>Дисплей для iPad A1822 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0216</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0217</id>
+    <name>Дисплей для iPad A2197 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4000</price>
+    <sku>IMAX-0217</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0218</id>
+    <name>Дисплей для iPad A1893 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0218</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0219</id>
+    <name>Дисплей для iPad A2270 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0219</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0220</id>
+    <name>Дисплей для iPad A2602 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0220</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0221</id>
+    <name>Дисплей для iPad A2604 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0221</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0222</id>
+    <name>Дисплей для iPad A2902 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>24500</price>
+    <sku>IMAX-0222</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0223</id>
+    <name>Дисплей для iPad A2588 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>14500</price>
+    <sku>IMAX-0223</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0224</id>
+    <name>Дисплей для iPad A2316 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>13500</price>
+    <sku>IMAX-0224</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0225</id>
+    <name>Дисплей для iPad A2377 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>24500</price>
+    <sku>IMAX-0225</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0226</id>
+    <name>Дисплей для iPad A2696 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0226</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0227</id>
+    <name>Дисплей для iPad A2378 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>24500</price>
+    <sku>IMAX-0227</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0228</id>
+    <name>Дисплей для iPad A2925 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>70000</price>
+    <sku>IMAX-0228</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0229</id>
+    <name>Дисплей для iPad A2436 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>24500</price>
+    <sku>IMAX-0229</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0230</id>
+    <name>Дисплей для iPad A2761 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>24500</price>
+    <sku>IMAX-0230</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0231</id>
+    <name>Дисплей для iPad A3266 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>24500</price>
+    <sku>IMAX-0231</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0232</id>
+    <name>Дисплей для iPad A3354 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0232</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0233</id>
+    <name>Дисплей для iPad A3360 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>70000</price>
+    <sku>IMAX-0233</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0234</id>
+    <name>Дисплей для iPad A3361 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>70000</price>
+    <sku>IMAX-0234</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0235</id>
+    <name>Дисплей для iPad A3269 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>25000</price>
+    <sku>IMAX-0235</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0236</id>
+    <name>Дисплей для iPad A2899 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>25000</price>
+    <sku>IMAX-0236</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0237</id>
+    <name>Дисплей для iPad A3268 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>25000</price>
+    <sku>IMAX-0237</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0238</id>
+    <name>Дисплей для iPad A2437 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>24500</price>
+    <sku>IMAX-0238</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0239</id>
+    <name>Дисплей для iPad A2459 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>24500</price>
+    <sku>IMAX-0239</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0240</id>
+    <name>Дисплей для iPad A3267 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>24500</price>
+    <sku>IMAX-0240</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0241</id>
+    <name>Тачскрин для iPad A1474 / A1475 / A1476 / A1822 / A1823 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0241</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0242</id>
+    <name>Тачскрин для iPad A2197 / A2198 / A2199 / A2200 / A2270 / A2428 / A2429 / A2430 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0242</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0243</id>
+    <name>Тачскрин для iPad A1893 / A1954 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0243</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0244</id>
+    <name>Тачскрин для iPad A2696 / A2757 / A2777 / A3162 / A3354 / A3355 / A3356 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0244</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
     <id>IMAX-0246</id>
     <name>Корпус для iPad A1475 — оригинал с разбора</name>
     <in_stock>true</in_stock>
     <price>1500</price>
     <sku>IMAX-0246</sku>
-    <amount>1</amount>
-    <description>Оригинальная запчасть с разбора. Цвет и комплектность уточняйте.</description>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0247</id>
+    <name>Корпус для iPad A1671 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0247</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
   </offer>
   <offer>
     <id>IMAX-0248</id>
@@ -15,7 +2193,1186 @@
     <in_stock>true</in_stock>
     <price>2000</price>
     <sku>IMAX-0248</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0249</id>
+    <name>Корпус для iPad A1876 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0249</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0250</id>
+    <name>Корпус для iPad A1893 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0250</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0251</id>
+    <name>Корпус для iPad A2152 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0251</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0252</id>
+    <name>Корпус для iPad A2197 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0252</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0253</id>
+    <name>Корпус для iPad A2270 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0253</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0254</id>
+    <name>Корпус для iPad A2316 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0254</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0255</id>
+    <name>Корпус для iPad A2377 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7500</price>
+    <sku>IMAX-0255</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0256</id>
+    <name>Корпус для iPad A2378 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0256</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0257</id>
+    <name>Корпус для iPad A2436 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>16500</price>
+    <sku>IMAX-0257</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0259</id>
+    <name>Корпус для iPad A2459 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>16500</price>
+    <sku>IMAX-0259</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0260</id>
+    <name>Корпус для iPad A2567 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0260</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0261</id>
+    <name>Корпус для iPad A2568 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7500</price>
+    <sku>IMAX-0261</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0262</id>
+    <name>Корпус для iPad A2588 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7500</price>
+    <sku>IMAX-0262</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0263</id>
+    <name>Корпус для iPad A2602 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0263</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0264</id>
+    <name>Корпус для iPad A2604 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5500</price>
+    <sku>IMAX-0264</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0265</id>
+    <name>Корпус для iPad A2696 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7500</price>
+    <sku>IMAX-0265</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0266</id>
+    <name>Корпус для iPad A2761 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0266</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0267</id>
+    <name>Корпус для iPad A2836 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>18500</price>
+    <sku>IMAX-0267</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0268</id>
+    <name>Корпус для iPad A2899 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>20000</price>
+    <sku>IMAX-0268</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0269</id>
+    <name>Корпус для iPad A2902 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0269</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0270</id>
+    <name>Корпус для iPad A2925 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>16500</price>
+    <sku>IMAX-0270</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0271</id>
+    <name>Корпус для iPad A2993 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0271</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0272</id>
+    <name>Корпус для iPad A2995 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0272</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0273</id>
+    <name>Корпус для iPad A3266 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>14500</price>
+    <sku>IMAX-0273</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0274</id>
+    <name>Корпус для iPad A3267 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>14500</price>
+    <sku>IMAX-0274</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0275</id>
+    <name>Корпус для iPad A3268 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>25000</price>
+    <sku>IMAX-0275</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0276</id>
+    <name>Корпус для iPad A3269 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>26500</price>
+    <sku>IMAX-0276</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0277</id>
+    <name>Корпус для iPad A3354 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0277</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0278</id>
+    <name>Корпус для iPad A3360 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>26500</price>
+    <sku>IMAX-0278</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0279</id>
+    <name>Корпус для iPad A3361 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>36500</price>
+    <sku>IMAX-0279</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0283</id>
+    <name>Аккумулятор для iPad A1475 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0283</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0284</id>
+    <name>Аккумулятор для iPad A1822 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0284</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0285</id>
+    <name>Аккумулятор для iPad A1893 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0285</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0286</id>
+    <name>Аккумулятор для iPad A2197 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0286</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0287</id>
+    <name>Аккумулятор для iPad A2270 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0287</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0288</id>
+    <name>Аккумулятор для iPad A2602 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0288</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0289</id>
+    <name>Аккумулятор для iPad A2604 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0289</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0290</id>
+    <name>Аккумулятор для iPad A2316 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0290</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0291</id>
+    <name>Аккумулятор для iPad A2588 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0291</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0292</id>
+    <name>Аккумулятор для iPad A2696 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0292</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0293</id>
+    <name>Аккумулятор для iPad A2902 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0293</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0294</id>
+    <name>Аккумулятор для iPad A3266 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0294</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0295</id>
+    <name>Аккумулятор для iPad A3267 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0295</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0296</id>
+    <name>Аккумулятор для iPad A3354 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0296</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0297</id>
+    <name>Аккумулятор для iPad A2567 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0297</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0298</id>
+    <name>Аккумулятор для iPad A2568 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0298</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0299</id>
+    <name>Аккумулятор для iPad A2993 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0299</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0300</id>
+    <name>Аккумулятор для iPad A2995 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0300</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0301</id>
+    <name>Аккумулятор для iPad A2377 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0301</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0302</id>
+    <name>Аккумулятор для iPad A2761 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0302</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0303</id>
+    <name>Аккумулятор для iPad A2378 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0303</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0304</id>
+    <name>Аккумулятор для iPad A2379 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0304</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0305</id>
+    <name>Аккумулятор для iPad A2461 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0305</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0306</id>
+    <name>Аккумулятор для iPad A2462 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0306</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0307</id>
+    <name>Аккумулятор для iPad A2436 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0307</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0308</id>
+    <name>Аккумулятор для iPad A2437 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0308</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0309</id>
+    <name>Аккумулятор для iPad A2764 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0309</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0310</id>
+    <name>Аккумулятор для iPad A2766 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0310</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0311</id>
+    <name>Аккумулятор для iPad A2899 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0311</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0312</id>
+    <name>Аккумулятор для iPad A3268 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0312</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0313</id>
+    <name>Аккумулятор для iPad A3269 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0313</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0314</id>
+    <name>Аккумулятор для iPad A2925 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0314</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0315</id>
+    <name>Аккумулятор для iPad A2926 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0315</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0316</id>
+    <name>Аккумулятор для iPad A3007 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0316</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0317</id>
+    <name>Материнская плата под SWAP для iPad A1475 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1000</price>
+    <sku>IMAX-0317</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0318</id>
+    <name>Материнская плата под SWAP для iPad A1822 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1000</price>
+    <sku>IMAX-0318</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0319</id>
+    <name>Материнская плата под SWAP для iPad A2197 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0319</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0320</id>
+    <name>Материнская плата под SWAP для iPad A1893 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0320</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0321</id>
+    <name>Материнская плата под SWAP для iPad A2270 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0321</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0322</id>
+    <name>Материнская плата под SWAP для iPad A2602 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0322</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0323</id>
+    <name>Материнская плата под SWAP для iPad A2604 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0323</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0324</id>
+    <name>Материнская плата под SWAP для iPad A2589 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8000</price>
+    <sku>IMAX-0324</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0325</id>
+    <name>Материнская плата под SWAP для iPad A2377 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0325</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0326</id>
+    <name>Материнская плата под SWAP для iPad A2696 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0326</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0327</id>
+    <name>Материнская плата под SWAP для iPad A2378 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0327</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0328</id>
+    <name>Материнская плата под SWAP для iPad A2925 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>16500</price>
+    <sku>IMAX-0328</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0329</id>
+    <name>Материнская плата под SWAP для iPad A2588 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7000</price>
+    <sku>IMAX-0329</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0330</id>
+    <name>Материнская плата под SWAP для iPad A2567 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0330</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0331</id>
+    <name>Материнская плата под SWAP для iPad A2568 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6600</price>
+    <sku>IMAX-0331</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0332</id>
+    <name>Материнская плата под SWAP для iPad A2836 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>14500</price>
+    <sku>IMAX-0332</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0333</id>
+    <name>Материнская плата под SWAP для iPad A2436 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0333</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0334</id>
+    <name>Материнская плата под SWAP для iPad A1671 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0334</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0335</id>
+    <name>Материнская плата под SWAP для iPad A2757 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7500</price>
+    <sku>IMAX-0335</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0336</id>
+    <name>Материнская плата под SWAP для iPad A2232 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0336</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0337</id>
+    <name>Материнская плата под SWAP для iPad A3266 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0337</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0338</id>
+    <name>Материнская плата под SWAP для iPad A3354 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0338</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0339</id>
+    <name>Материнская плата под SWAP для iPad A3360 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>22500</price>
+    <sku>IMAX-0339</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0340</id>
+    <name>Материнская плата под SWAP для iPad A3361 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>25000</price>
+    <sku>IMAX-0340</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0341</id>
+    <name>Материнская плата под SWAP для iPad A3269 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>22500</price>
+    <sku>IMAX-0341</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0342</id>
+    <name>Материнская плата под SWAP для iPad A2899 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>16500</price>
+    <sku>IMAX-0342</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0343</id>
+    <name>Материнская плата под SWAP для iPad A3268 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>18500</price>
+    <sku>IMAX-0343</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0344</id>
+    <name>Материнская плата под SWAP для iPad A2437 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0344</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0345</id>
+    <name>Материнская плата под SWAP для iPad A2459 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0345</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0346</id>
+    <name>Материнская плата под SWAP для iPad A3267 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>14500</price>
+    <sku>IMAX-0346</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0347</id>
+    <name>Материнская плата под SWAP для iPad A2903 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>12500</price>
+    <sku>IMAX-0347</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0348</id>
+    <name>Дисплей для Apple Watch Series 6 44 мм — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0348</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0349</id>
+    <name>Дисплей для Apple Watch Series 7 41 мм — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0349</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0350</id>
+    <name>Дисплей для Apple Watch Series 7 45 мм — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0350</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0351</id>
+    <name>Дисплей для Apple Watch Series 8 41 мм — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0351</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0352</id>
+    <name>Дисплей для Apple Watch Series 8 45 мм — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>6500</price>
+    <sku>IMAX-0352</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0353</id>
+    <name>Дисплей для Apple Watch Ultra 1 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0353</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0354</id>
+    <name>Дисплей для Apple Watch Series 7 45 мм Sapphire — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0354</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0355</id>
+    <name>Дисплей для Apple Watch Series 6 44 мм Sapphire — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7000</price>
+    <sku>IMAX-0355</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0356</id>
+    <name>Дисплей для Apple Watch Series 7 41 мм Sapphire — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>7000</price>
+    <sku>IMAX-0356</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0357</id>
+    <name>Корпус для Apple Watch 8 45mm</name>
+    <in_stock>true</in_stock>
+    <price>3500</price>
+    <sku>IMAX-0357</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0358</id>
+    <name>Корпус для Apple Watch Ultra 1 49mm</name>
+    <in_stock>true</in_stock>
+    <price>4500</price>
+    <sku>IMAX-0358</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0359</id>
+    <name>Аккумулятор для Apple Watch S7 (45 мм)</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0359</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0360</id>
+    <name>Аккумулятор A2277 для Apple Watch Series 5 40 мм A2277 SE 40 мм</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0360</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0361</id>
+    <name>Аккумулятор Apple Watch Ultra 49mm</name>
+    <in_stock>true</in_stock>
+    <price>5000</price>
+    <sku>IMAX-0361</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0362</id>
+    <name>Apple Watch Ultra 1 2 49 мм, задняя крышка</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0362</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0363</id>
+    <name>Дисплей в сборе для iMac 24″ M1 A2438 / A2439 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>35000</price>
+    <sku>IMAX-0363</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0364</id>
+    <name>Корпус с ножкой для iMac 24″ M1 A2438 / A2439 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>10000</price>
+    <sku>IMAX-0364</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0365</id>
+    <name>Материнская плата под SWAP для iMac 24″ M1 A2438 / A2439 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>8500</price>
+    <sku>IMAX-0365</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0366</id>
+    <name>Аудио плата для MacBook Air 13'' M1 A2337 (2020) (Разбор)</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0366</sku>
+    <amount>10</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0367</id>
+    <name>Датчик положения дисплейного модуля LAS MacBook Air 13 M3 A3113 Mid 2022</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0367</sku>
     <amount>1</amount>
-    <description>Оригинальная запчасть с разбора. Цвет и комплектность уточняйте.</description>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0368</id>
+    <name>Датчик положения дисплейного модуля LAS MacBook Pro 14 M2 A2779 A2992 Late 2023</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0368</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0369</id>
+    <name>Датчик режима сна (открытие / закрытие крышки матрицы) MacBook Air 14" M2 A2681</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0369</sku>
+    <amount>5</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0370</id>
+    <name>Динамики Mac Book air 13 2022 (A2681) ОРИГИНАЛ</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0370</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0371</id>
+    <name>Кулер (вентилятор)  для MacBook Pro 16" M1 A2485 (2021)</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0371</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0372</id>
+    <name>Кулер (вентилятор) для MacBook Pro 14" M1 A2442 (2021) (Разбор)</name>
+    <in_stock>true</in_stock>
+    <price>1800</price>
+    <sku>IMAX-0372</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0373</id>
+    <name>Плата с разъемом подключения клавиатуры для MacBook Air 13" M2 A2681 Mid 2022</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0373</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0374</id>
+    <name>Плата управления клавиатурой для MacBook Air Retina 15" A2941 [M2] (Mid 2023)</name>
+    <in_stock>true</in_stock>
+    <price>4000</price>
+    <sku>IMAX-0374</sku>
+    <amount>1</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0375</id>
+    <name>Шлейф кнопки Home iPad 9 (A2602) ОРИГИНАЛ</name>
+    <in_stock>true</in_stock>
+    <price>500</price>
+    <sku>IMAX-0375</sku>
+    <amount>3</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0376</id>
+    <name>Стикеры (пломбы)для коробки iPhone Айфон 16 pro/pro Max, 17 pro/pro Max</name>
+    <in_stock>true</in_stock>
+    <price>450</price>
+    <sku>IMAX-0376</sku>
+    <amount>50</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0377</id>
+    <name>Вибромотор для Apple Watch 7 45 mm (taptic engine apple watch 7 45 mm)</name>
+    <in_stock>true</in_stock>
+    <price>800</price>
+    <sku>IMAX-0377</sku>
+    <amount>10</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0378</id>
+    <name>Вибромотор Apple Watch Ultra 49mm</name>
+    <in_stock>true</in_stock>
+    <price>2500</price>
+    <sku>IMAX-0378</sku>
+    <amount>4</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0379</id>
+    <name>Динамик Apple Watch Series 7 / 8 / 9 45mm</name>
+    <in_stock>true</in_stock>
+    <price>800</price>
+    <sku>IMAX-0379</sku>
+    <amount>2</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0380</id>
+    <name>Зарядные устройства для Apple Watch</name>
+    <in_stock>true</in_stock>
+    <price>1000</price>
+    <sku>IMAX-0380</sku>
+    <amount>30</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0381</id>
+    <name>Ремни для Apple Watch (Б/У , ОРИГИНАЛ)</name>
+    <in_stock>true</in_stock>
+    <price>1000</price>
+    <sku>IMAX-0381</sku>
+    <amount>15</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0382</id>
+    <name>Ремни для Apple Watch 3,4,5,6,7,8 series (КОПИЯ)</name>
+    <in_stock>true</in_stock>
+    <price>65</price>
+    <sku>IMAX-0382</sku>
+    <amount>30</amount>
+    <description>Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0383</id>
+    <name>Наушники+провод ( usb lightning) (КОПИЯ)</name>
+    <in_stock>true</in_stock>
+    <price>85</price>
+    <sku>IMAX-0383</sku>
+    <amount>50</amount>
+    <description>Цвет и комплектность уточняйте.</description>
   </offer>
 </catalog>
