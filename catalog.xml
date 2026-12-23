@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <offer>
+    <id>IMAX-0246</id>
+    <name>Корпус для iPad A1475 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>1500</price>
+    <sku>IMAX-0246</sku>
+    <amount>1</amount>
+    <description>Оригинальная запчасть с разбора. Цвет и комплектность уточняйте.</description>
+  </offer>
+  <offer>
+    <id>IMAX-0248</id>
+    <name>Корпус для iPad A1822 — оригинал с разбора</name>
+    <in_stock>true</in_stock>
+    <price>2000</price>
+    <sku>IMAX-0248</sku>
+    <amount>1</amount>
+    <description>Оригинальная запчасть с разбора. Цвет и комплектность уточняйте.</description>
+  </offer>
+</catalog>
